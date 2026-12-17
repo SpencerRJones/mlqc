@@ -12,7 +12,9 @@ authors = [{name = "Spencer R. Jones"}]
 dependencies = [
     "numpy",
     "xarray",
+    "netcdf4",
     "torch",
+    "tqdm",
     "matplotlib",
     "jupyter"
 ]
