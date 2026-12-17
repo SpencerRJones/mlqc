@@ -13,6 +13,7 @@ dependencies:
   - netcdf4
   - pandas
   - matplotlib
+  - cartopy
   - jupyter
   - pytorch
   - tqdm

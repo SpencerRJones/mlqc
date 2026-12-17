@@ -48,6 +48,7 @@ def QualityControl(sensor:             str,
     normalizer = MinMaxNormalizer(sensor=sensor.sensor_name, satellite=satellite)
     
     #--- Process data ---#
+    results = []
     for file in files:
         
         #Read in file
@@ -130,8 +131,9 @@ def QualityControl(sensor:             str,
             with open(f'{save_path}/{outfile}', 'wb') as f:
                 pickle.dump(out, f)
 
+        results.append(returnables)
 
-        return returnables
+    return results
 
 ########################################################################
 
