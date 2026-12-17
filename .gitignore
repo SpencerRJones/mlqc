@@ -1,0 +1,20 @@
+# Large training data (regenerate with training/create_training_data.py)
+training/training_data/
+*.nc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Environment / editor
+.env
+.venv/
+.vscode/
+.idea/
+.DS_Store

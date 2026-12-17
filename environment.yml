@@ -1,17 +1,18 @@
+########################################################################
+# environment.yml
+# 
+# Standard environment includes GPU compatibility through CUDA
+########################################################################
 name: mlqc
 channels:
   - conda-forge
-  - defaults
 dependencies:
   - python=3.11
-  - xarray
   - numpy
-  - jupyter
-  - matplotlib
-  - pandas
+  - xarray
   - netcdf4
-  - h5py
-  - pip
-  - pip:
-      - torch
-      - torchvision 
+  - pandas
+  - matplotlib
+  - jupyter
+  - pytorch
+  - tqdm

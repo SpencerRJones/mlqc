@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mlqc"
+version = "1.1.0"
+description = "The Machine-Learning Quality Control (MLQC) system for passive microwave sensors."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{name = "Spencer R. Jones"}]
+dependencies = [
+    "numpy",
+    "xarray",
+    "torch",
+    "matplotlib",
+    "jupyter"
+]
+license = "MIT"
+license-files = ["LICENSE"]
+
+[project.urls]
+Homepage = "https://github.com/SpencerRJones/mlqc"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+#[tool.setuptools.package-data]
+#mlqc = ["pt/*.pt"]
