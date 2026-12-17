@@ -27,5 +27,5 @@ Homepage = "https://github.com/SpencerRJones/mlqc"
 [tool.setuptools.packages.find]
 where = ["src"]
 
-#[tool.setuptools.package-data]
-#mlqc = ["pt/*.pt"]
+[tool.setuptools.package-data]
+mlqc = ["model_pt/*/*.pt", "norm_params/*/*.npy"]
